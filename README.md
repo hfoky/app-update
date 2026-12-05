@@ -39,6 +39,11 @@ Phone Flip Manager to nowoczesna, wysoce zaawansowana i intuicyjna aplikacja mob
 
 ---
 
+## WYMAGANIA
+Aplikacja działa na Android 9+, jednak nie ładuje się w niej poprawnie liquid Glass wprowadzony w wersji v1.3, przez co zaleca się korzystać z androida 13+ bądź z starszej wersji aplikacji bez nowych efektów i funkcji.
+
+---
+
 ## TECHNOLOGIA
 
 * **Language**: [Kotlin](https://kotlinlang.org/)
