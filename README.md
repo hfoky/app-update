@@ -1,7 +1,7 @@
 # HFOKY APP
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-8.0%2B-green.svg?style=for-the-badge&logo=android" alt="Android" />
+  <img src="https://img.shields.io/badge/Android-13%2B-green.svg?style=for-the-badge&logo=android" alt="Android" />
   <img src="https://img.shields.io/badge/Kotlin-2.2-blue.svg?style=for-the-badge&logo=kotlin" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-purple.svg?style=for-the-badge&logo=jetpackcompose" alt="Compose" />
   <img src="https://img.shields.io/badge/Architecture-MVVM-orange.svg?style=for-the-badge" alt="MVVM" />
